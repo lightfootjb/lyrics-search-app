@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>LyricsSearch</title>
+    <script src="script.js" defer></script> <!-- load script -->
+  </head>
+  <body>
+    <header>
+      <h1>LyricsSearch</h1>
+
+      <form id="form"> <!-- search form -->
+        <input id="search" placeholder="Enter artist or song..." />
+        <button type="submit">Search</button>
+      </form>
+
+      <div class="header-actions">
+        <button id="clear" class="btn btn-outline btn-small" type="button">
+          Clear Results
+        </button> <!-- clear button -->
+      </div>
+
+      <div id="recent-searches" class="recent-searches"></div> <!-- recent searches -->
+    </header>
+
+    <div id="result" class="container">
+      <p>Results will be displayed here</p> <!-- default message -->
+    </div>
+
+    <div id="more" class="container centered"></div> <!-- pagination -->
+  </body>
+</html>

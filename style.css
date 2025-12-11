@@ -1,0 +1,212 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #111; /* dark theme */
+  font-family: Arial, sans-serif;
+  margin: 0;
+  color: #f5f5f5; /* light text */
+}
+
+button {
+  cursor: pointer; /* pointer cursor */
+}
+
+button:active {
+  transform: scale(0.95); /* press effect */
+}
+
+input:focus,
+button:focus {
+  outline: none; /* remove outline */
+}
+
+header {
+  background-image: url('https://images.unsplash.com/photo-1510915361894-db8b60106cb1?auto=format&fit=crop&w=1350&q=80');
+  background-size: cover; 
+  background-position: center; 
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 100px 20px; 
+  position: relative;
+}
+
+header::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  background-color: rgba(0,0,0,0.6); 
+}
+
+header * {
+  z-index: 1;
+}
+
+.header-actions {
+  margin-top: 10px; 
+}
+
+form {
+  position: relative; 
+  width: 500px;
+  max-width: 100%;
+}
+
+form input {
+  border: 0;
+  border-radius: 50px; 
+  font-size: 16px;
+  padding: 15px 30px;
+  width: 100%;
+}
+
+form button {
+  position: absolute;
+  top: 2px;
+  right: 2px;
+  background-color: #e056fd; 
+  border: 0;
+  border-radius: 50px; 
+  color: #fff;
+  font-size: 16px;
+  padding: 13px 30px;
+}
+
+.btn {
+  background-color: #8d56fd; 
+  border: 0;
+  border-radius: 10px; 
+  color: #fff;
+  padding: 6px 12px;
+  font-size: 14px;
+}
+
+.btn-small {
+  font-size: 12px;
+  padding: 4px 10px; 
+}
+
+.btn-outline {
+  background: transparent;
+  border: 1px solid #fff; 
+}
+
+.btn:hover,
+form button:hover {
+  opacity: 0.9; 
+}
+
+ul.songs {
+  list-style: none; 
+  padding: 0;
+}
+
+ul.songs li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between; 
+  margin: 10px 0;
+  padding: 8px 10px;
+  border-radius: 8px; 
+  background-color: #1e1e1e; 
+}
+
+.song-main {
+  display: flex;
+  align-items: center;
+}
+
+.album-cover {
+  width: 48px;
+  height: 48px;
+  object-fit: cover; 
+  border-radius: 6px;
+  margin-right: 10px;
+}
+
+.button-group {
+  display: flex;
+  gap: 8px; 
+}
+
+.container {
+  margin: 30px auto;
+  width: 500px;
+  max-width: 100%;
+  background-color: #181818; 
+  padding: 15px 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.6); 
+}
+
+.container h2 {
+  font-weight: 300; 
+  margin-top: 0;
+}
+
+.container p {
+  text-align: center;
+}
+
+.centered {
+  display: flex; 
+  justify-content: center; 
+}
+
+.centered button {
+  transform: scale(1.1); 
+  margin: 10px;
+}
+
+span.lyrics {
+  display: block;
+  max-height: 400px; 
+  overflow-y: auto; 
+  white-space: pre-wrap; 
+  background-color: rgba(255,255,255,0.05);
+  padding: 12px;
+  border-radius: 8px; 
+}
+
+.recent-searches {
+  margin-top: 15px;
+  text-align: center; 
+}
+
+.recent-searches-buttons {
+  display: flex;
+  flex-wrap: wrap; 
+  gap: 6px;
+  justify-content: center;
+}
+
+@media (max-width: 600px) {
+  header {
+    padding: 60px 15px; 
+  }
+
+  form {
+    width: 100%;
+  }
+
+  .container {
+    width: 90%; 
+  }
+
+  ul.songs li {
+    flex-direction: column; 
+    align-items: flex-start;
+  }
+
+  .button-group {
+    margin-top: 8px;
+    align-self: flex-end; 
+  }
+}
